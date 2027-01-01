@@ -1,7 +1,7 @@
 
 
 
-# 🚢 Titanic Survival Prediction – Data Cleaning & Exploratory Data Analysis
+#  Titanic Survival Prediction – Data Cleaning & Exploratory Data Analysis
 
 <p align="center">
   <b>Beeskilled Internship | Week 1 – Mini Project 1</b>
